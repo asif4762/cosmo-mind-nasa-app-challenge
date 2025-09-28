@@ -1159,6 +1159,7 @@
     "ASTER": {
       "years": {
         "2000": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2000.png",
           "per_picture_info": "Baseline Southwest anomalies; GDEM used for initial national digital mapping.",
           "aster_data": {
             "mean_lst_anomaly_c": 0.4,
@@ -1167,6 +1168,7 @@
           "community_impact_response": "Foundational elevation data for water and infrastructure planning across Western States."
         },
         "2001": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2001.png",
           "per_picture_info": "Southwest anomalies increase; VNIR/SWIR monitor Sun Belt LUCC.",
           "aster_data": {
             "mean_lst_anomaly_c": 0.9,
@@ -1175,6 +1177,7 @@
           "community_impact_response": "Managed urban sprawl while protecting sensitive desert ecosystems."
         },
         "2002": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2002.png",
           "per_picture_info": "UHI intensifies around Phoenix/Las Vegas (Max: +3.5°C).",
           "aster_data": {
             "mean_lst_anomaly_c": 1.3,
@@ -1183,6 +1186,7 @@
           "community_impact_response": "Utilities predicted peak demand; guided conservation messaging."
         },
         "2003": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2003.png",
           "per_picture_info": "Widespread anomalies; TIR monitors geothermal potential in the West.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.6,
@@ -1191,6 +1195,7 @@
           "community_impact_response": "Supported expansion of geothermal projects."
         },
         "2004": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2004.png",
           "per_picture_info": "High anomalies drive large wildfires; ASTER used for real-time detection.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.9,
@@ -1199,6 +1204,7 @@
           "community_impact_response": "Integrated into NIFC for rapid fire mapping and resource allocation."
         },
         "2005": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2005.png",
           "per_picture_info": "LST stabilizes; monitored hurricane impacts (Katrina) on coastal LUCC/infrastructure.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.2,
@@ -1207,6 +1213,7 @@
           "community_impact_response": "Post-disaster imagery guided FEMA and long-term coastal restoration."
         },
         "2006": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2006.png",
           "per_picture_info": "Western anomalies increase with high ET/soil moisture loss.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.5,
@@ -1215,6 +1222,7 @@
           "community_impact_response": "Enabled precision agriculture; shift to less water-intensive crops."
         },
         "2007": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2007.png",
           "per_picture_info": "Extreme anomalies (Max: +4.2°C) in the Southwest; monitored Colorado River basin vegetation.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.1,
@@ -1223,6 +1231,7 @@
           "community_impact_response": "Confirmed severe ecological stress; informed basin water allocation policy."
         },
         "2008": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2008.png",
           "per_picture_info": "High anomalies persist; GDEM models Midwest flooding.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.8,
@@ -1231,6 +1240,7 @@
           "community_impact_response": "Supported flood control and resilient ag drainage design."
         },
         "2009": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2009.png",
           "per_picture_info": "LST stabilizes; VNIR tracks pine beetle epidemic decline (tree mortality).",
           "aster_data": {
             "mean_lst_anomaly_c": 1.3,
@@ -1238,7 +1248,7 @@
           },
           "community_impact_response": "Targeted logging/mitigation slowed spread."
         },
-        "2010": {
+        "2010": {"img": "/Terra_Images/ASTER/USA/Aster_usa_2010.png",
           "per_picture_info": "Widespread anomalies; GDEM used for Haiti earthquake damage assessment.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.9,
@@ -1247,6 +1257,7 @@
           "community_impact_response": "Public GDEM release aided international relief operations."
         },
         "2011": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2011.png",
           "per_picture_info": "Extreme drought in Texas/Southern Plains (Max: +4.5°C).",
           "aster_data": {
             "mean_lst_anomaly_c": 2.2,
@@ -1255,6 +1266,7 @@
           "community_impact_response": "LST+NDVI informed herd/crop decisions and insurance payouts."
         },
         "2012": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2012.png",
           "per_picture_info": "Midwest anomalies increase with major heat stress on corn/soy.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.5,
@@ -1263,6 +1275,7 @@
           "community_impact_response": "Confirmed widespread crop failure; triggered federal aid."
         },
         "2013": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2013.png",
           "per_picture_info": "LST stabilizes; monitored Aleutian volcanoes for aviation safety.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.7,
@@ -1271,6 +1284,7 @@
           "community_impact_response": "Real-time ash/thermal monitoring protected trans-Pacific routes."
         },
         "2014": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2014.png",
           "per_picture_info": "Anomalies fuel massive Western wildfires; tracked post-fire debris flow potential.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.0,
@@ -1279,6 +1293,7 @@
           "community_impact_response": "Debris flow warnings protected downstream communities."
         },
         "2015": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2015.png",
           "per_picture_info": "Strong El Niño → very high anomalies in West/Southwest.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.4,
@@ -1287,6 +1302,7 @@
           "community_impact_response": "Confirmed California drought; mandated water savings and desalination investment."
         },
         "2016": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2016.png",
           "per_picture_info": "High LST; monitored UHI around East Coast cities.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.1,
@@ -1295,6 +1311,7 @@
           "community_impact_response": "Identified neighborhoods for cooling infrastructure/green space."
         },
         "2017": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2017.png",
           "per_picture_info": "High LST across West leading to record-setting California wildfires.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.3,
@@ -1303,6 +1320,7 @@
           "community_impact_response": "Real-time fire mapping guided evacuations, protecting homes."
         },
         "2018": {
+          "img": "/Terra_Images/ASTER/USA/Aster_usa_2018.png",
           "per_picture_info": "Anomalies stabilize; GDEM models Hurricane Florence impacts.",
           "aster_data": {
             "mean_lst_anomaly_c": 1.8,
@@ -1311,6 +1329,7 @@
           "community_impact_response": "Precise elevation informed flood zones and rebuilding."
         },
         "2019": {
+           "img": "/Terra_Images/ASTER/USA/Aster_usa_2019.png",
           "per_picture_info": "West spike (Max: +4.9°C); VNIR/SWIR monitor heat stress on specialty crops.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.6,
@@ -1319,6 +1338,7 @@
           "community_impact_response": "Optimized drip irrigation conserving water and mitigating heat damage."
         },
         "2020": {
+           "img": "/Terra_Images/ASTER/USA/Aster_usa_2020.png",
           "per_picture_info": "High LST fuels intense wildfire season; detected elevated subsurface temperatures pre-fire.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.5,
@@ -1327,6 +1347,7 @@
           "community_impact_response": "Ignition probability model improved controlled burns and rapid attack."
         },
         "2021": {
+           "img": "/Terra_Images/ASTER/USA/Aster_usa_2021.png",
           "per_picture_info": "New higher baseline (Mean: +3.0°C) across the West confirms climate shift.",
           "aster_data": {
             "mean_lst_anomaly_c": 3.0,
@@ -1335,6 +1356,7 @@
           "community_impact_response": "Overhauled water laws and energy policy for the 'new normal'."
         },
         "2022": {
+           "img": "/Terra_Images/ASTER/USA/Aster_usa_2022.png",
           "per_picture_info": "Anomalies recede slightly; monitored agricultural runoff effects on Great Lakes thermal health.",
           "aster_data": {
             "mean_lst_anomaly_c": 2.7,
@@ -1343,6 +1365,7 @@
           "community_impact_response": "Targeted runoff reduction to manage nutrient loading/algal blooms."
         },
         "2023": {
+           "img": "/Terra_Images/ASTER/USA/Aster_usa_2023.png",
           "per_picture_info": "Record-breaking heat (Max: +5.5°C) confirms national climate emergency.",
           "aster_data": {
             "mean_lst_anomaly_c": 3.2,
@@ -1351,6 +1374,7 @@
           "community_impact_response": "National heat alerts impacted school closures/work hours."
         },
         "2024": {
+           "img": "/Terra_Images/ASTER/USA/Aster_usa_2024.png",
           "per_picture_info": "Extremely high LST; monitored National Parks ecosystem heat/drought stress.",
           "aster_data": {
             "mean_lst_anomaly_c": 3.1,
